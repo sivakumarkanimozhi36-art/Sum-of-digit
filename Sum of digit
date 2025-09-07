@@ -1,0 +1,21 @@
+import java.util.Scanner;
+Public class Main
+{
+Public Static void main(String[]args)
+{
+Scanner sc=nwe Scanner (System. in);
+int num=nextInt();
+{
+int sum=0;
+while(n>0);
+{
+int digit=n%10;
+sum=sum+digit;
+n=n/10;
+}
+System.out.println(sum);
+}
+}
+}
+
+
